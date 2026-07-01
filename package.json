@@ -1,0 +1,16 @@
+{
+  "name": "com.unity.contextual-menu",
+  "version": "0.0.3",
+  "displayName": "Contextual Menu",
+  "description": "A contextual menu manager for Unity applications where you can configure on your own..",
+  "unity": "2021.3",
+  "dependencies": {
+    "com.unity.textmeshpro": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "ContextualMenuSample",
+      "path": "Samples~/ContextualMenuSample"
+    }
+  ]
+}
